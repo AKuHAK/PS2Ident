@@ -986,6 +986,9 @@ const char *GetMECHACONChipDesc(unsigned int revision)
         case 0x010700:
             description = "CXP102064-003R"; // A-chassis DTL-H10000 v2
             break;
+        case 0x010780:
+            description = "CXP102064-009R"; // DTL-H10100
+            break;
         case 0x010800:
             description = "CXP102064-002R"; // A-chassis SCPH-10K/15K GH-003
             break;
